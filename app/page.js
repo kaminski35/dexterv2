@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { ethers } from "ethers";
 
+console.log("Loaded presale address:", process.env.NEXT_PUBLIC_PRESALE_ADDRESS);
 const tokenAddress = process.env.NEXT_PUBLIC_TOKEN_ADDRESS;
 const presaleAddress = process.env.NEXT_PUBLIC_PRESALE_ADDRESS;
 
